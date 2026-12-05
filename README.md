@@ -437,7 +437,7 @@ third-party dependencies are `golang.org/x/sys`,
 
 ## Development
 
-Go 1.26.9 baseline. Verify standalone against the pinned dependencies:
+Go 1.26.11 baseline. Verify standalone against the pinned dependencies:
 
 ```sh
 GOWORK=off go test ./...
